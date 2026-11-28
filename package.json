@@ -4,7 +4,7 @@
   "author": "Fourty3000",
   "description": "Launcher for Eminium Games",
   "private": true,
-  "version": "3.4.40",
+  "version": "3.4.41",
   "license": "MIT",
   "main": "dist-electron/main.js",
   "scripts": {
@@ -173,16 +173,18 @@
   "devDependencies": {
     "@electron/notarize": "^3.0.0",
     "@types/dompurify": "^3.0.5",
-    "electron": "^41.10.7",
-    "electron-builder": "^26.8.1",
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.0",
     "prettier": "^3.8.3",
     "sass-embedded": "^1.99.0",
-    "typescript": "^6.0.3",
+    "typescript": "^7.0.2",
     "vite": "^8.0.10",
-    "vite-plugin-electron": "^0.29.1"
+    "vite-plugin-electron": "^1.2.0"
   },
   "allowScripts": {
     "@parcel/watcher@2.6.0": true,
-    "electron@41.10.7": true
+    "electron@41.10.7": true,
+    "electron-winstaller@5.4.0": true,
+    "github:devsnek/node-register-scheme#e7cc9a63a1f512565da44cb57316d9fb10750e17": true
   }
 }
