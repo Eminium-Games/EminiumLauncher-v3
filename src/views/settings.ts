@@ -378,6 +378,26 @@ export async function initSettings() {
 
           return wrap
         }
+      },
+      {
+        id: 'postquantum',
+        title: t('patch.postquantum.title'),
+        body: () => {
+          const wrap = document.createElement('div')
+          const p1 = document.createElement('p')
+          p1.style.cssText = 'margin-bottom:1rem;opacity:0.85;line-height:1.6;'
+          p1.textContent = t('patch.postquantum.p1')
+          wrap.appendChild(p1)
+          const p2 = document.createElement('p')
+          p2.style.cssText = 'margin-bottom:1rem;opacity:0.85;line-height:1.6;'
+          p2.textContent = t('patch.postquantum.p2')
+          wrap.appendChild(p2)
+          const p3 = document.createElement('p')
+          p3.style.cssText = 'opacity:0.7;font-size:0.85rem;'
+          p3.textContent = t('patch.postquantum.p3')
+          wrap.appendChild(p3)
+          return wrap
+        }
       }
     ]
 
